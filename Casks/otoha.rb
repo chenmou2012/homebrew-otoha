@@ -5,8 +5,8 @@
 cask "otoha" do
   arch arm: "arm64"
 
-  version "0.5.0-rc.1-macos.1"
-  sha256 "6146f606e734665ce03ea7b11d71fd3cfbf245f0b940ed650069138cdbdbebb1"
+  version "0.5.0-rc.1-macos.2"
+  sha256 "c4785273b13bdc87b2305287412d7a5ce626ad59ad51a0af8ea6168964c697dc"
 
   url "https://github.com/chenmou2012/otoha-mac/releases/download/v#{version}/Otoha-#{version}-macos-#{arch}.tar.gz"
   name "Otoha 音羽输入法"
